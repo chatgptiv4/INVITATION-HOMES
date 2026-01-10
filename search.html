@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Search Homes | Invitation Homes</title>
+    <link rel="stylesheet" href="styles/main.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+    <!-- Header (Same as Index) -->
+    <header class="main-header">
+        <div class="header-container">
+            <button class="menu-toggle" aria-label="Open Menu">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor">
+                    <path d="M3 18h18v-2H3v2zm0-5h18v-2H3v2zm0-7v2h18V6H3z"></path>
+                </svg>
+            </button>
+            <div class="logo">
+                <a href="index.html">
+                    <img src="assets/images/Logo.svg" alt="Invitation Homes Logo">
+                </a>
+            </div>
+            <nav class="main-nav">
+                <ul>
+                    <li><button>Find your home</button></li>
+                    <li><button>Our difference</button></li>
+                    <li><button>Resources</button></li>
+                    <li><button>About</button></li>
+                </ul>
+            </nav>
+            <div class="header-actions">
+                <div class="profile-menu">
+                    <button class="profile-btn">
+                        <svg width="24" height="24" fill="currentColor" viewBox="0 0 24 24">
+                            <path
+                                d="M12 12c2.21 0 4-1.79 4-4s-1.79-4-4-4-4 1.79-4 4 1.79 4 4 4zm0 2c-2.67 0-8 1.34-8 4v2h16v-2c0-2.66-5.33-4-8-4z">
+                            </path>
+                        </svg>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Filter Bar (New) -->
+    <div class="filter-bar">
+        <div class="filter-container">
+            <div class="filter-search">
+                <svg width="18" height="18" fill="none" class="search-icon" viewBox="0 0 24 24" stroke="currentColor">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                        d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z" />
+                </svg>
+                <input type="text" placeholder="City, Zip, or Address" value="Tampa, FL">
+            </div>
+            <div class="filter-options">
+                <button class="filter-btn">Price <svg width="12" height="12" viewBox="0 0 24 24" fill="currentColor">
+                        <path d="M7 10l5 5 5-5z" />
+                    </svg></button>
+                <button class="filter-btn">Beds / Baths <svg width="12" height="12" viewBox="0 0 24 24"
+                        fill="currentColor">
+                        <path d="M7 10l5 5 5-5z" />
+                    </svg></button>
+                <button class="filter-btn">Area (sqft) <svg width="12" height="12" viewBox="0 0 24 24"
+                        fill="currentColor">
+                        <path d="M7 10l5 5 5-5z" />
+                    </svg></button>
+                <button class="filter-btn more-filters">More Filters</button>
+            </div>
+            <div class="view-toggle">
+                <button class="toggle-btn active" aria-label="List View">List</button>
+                <button class="toggle-btn" aria-label="Map View">Map</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Main Search Content -->
+    <main class="search-layout">
+        <!-- Map Panel -->
+        <div class="map-panel">
+            <div class="map-placeholder">
+                <div class="map-message">
+                    <h3>Map View</h3>
+                    <p>Map visualization would load here.</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- Listings Panel -->
+        <div class="listings-panel">
+            <div class="listings-header">
+                <h2>142 Homes in Tampa, FL</h2>
+                <div class="sort-options">
+                    <span>Sort by:</span>
+                    <select>
+                        <option>Newest</option>
+                        <option>Price: Low to High</option>
+                        <option>Price: High to Low</option>
+                    </select>
+                </div>
+            </div>
+
+            <div class="listings-grid">
+                <!-- Listing Card 1 -->
+                <div class="listing-card">
+                    <div class="card-image-wrapper">
+                        <img src="assets/images/markets/house1.jpg" alt="House">
+                        <span class="badge new">New</span>
+                        <button class="favorite-btn">♡</button>
+                    </div>
+                    <div class="card-details">
+                        <div class="card-price">$2,450 <span>/mo</span></div>
+                        <div class="card-address">1234 Palm Grove Dr, Tampa, FL</div>
+                        <div class="card-specs">
+                            <span>🛏 3 bd</span>
+                            <span>🚿 2 ba</span>
+                            <span>📐 1,850 sqft</span>
+                        </div>
+                        <div class="card-amenities">
+                            <span>Pet Friendly</span> • <span>Smart Home</span>
+                        </div>
+                        <a href="property.html" class="apply-btn"
+                            style="text-align:center; text-decoration:none; display:block;">View Details</a>
+                    </div>
+                </div>
+
+                <!-- Listing Card 2 -->
+                <div class="listing-card">
+                    <div class="card-image-wrapper">
+                        <img src="assets/images/markets/house2.jpg" alt="House">
+                        <button class="favorite-btn">♡</button>
+                    </div>
+                    <div class="card-details">
+                        <div class="card-price">$2,800 <span>/mo</span></div>
+                        <div class="card-address">5678 Sunny Court, Tampa, FL</div>
+                        <div class="card-specs">
+                            <span>🛏 4 bd</span>
+                            <span>🚿 3 ba</span>
+                            <span>📐 2,200 sqft</span>
+                        </div>
+                        <div class="card-amenities">
+                            <span>Pool</span> • <span>Large Yard</span>
+                        </div>
+                        <a href="property.html" class="apply-btn"
+                            style="text-align:center; text-decoration:none; display:block;">View Details</a>
+                    </div>
+                </div>
+
+                <!-- Listing Card 3 -->
+                <div class="listing-card">
+                    <div class="card-image-wrapper">
+                        <img src="assets/images/markets/house3.jpg" alt="House">
+                        <span class="badge special">Special</span>
+                        <button class="favorite-btn">♡</button>
+                    </div>
+                    <div class="card-details">
+                        <div class="card-price">$1,950 <span>/mo</span></div>
+                        <div class="card-address">910 Oak Lane, Brandon, FL</div>
+                        <div class="card-specs">
+                            <span>🛏 3 bd</span>
+                            <span>🚿 2 ba</span>
+                            <span>📐 1,400 sqft</span>
+                        </div>
+                        <div class="card-amenities">
+                            <span>Pet Friendly</span>
+                        </div>
+                        <a href="property.html" class="apply-btn"
+                            style="text-align:center; text-decoration:none; display:block;">View Details</a>
+                    </div>
+                </div>
+                <!-- Listing Card 4 -->
+                <div class="listing-card">
+                    <div class="card-image-wrapper">
+                        <img src="assets/images/markets/phx.jpg" alt="House">
+                        <button class="favorite-btn">♡</button>
+                    </div>
+                    <div class="card-details">
+                        <div class="card-price">$3,200 <span>/mo</span></div>
+                        <div class="card-address">222 Waterfront way, Tampa, FL</div>
+                        <div class="card-specs">
+                            <span>🛏 5 bd</span>
+                            <span>🚿 3 ba</span>
+                            <span>📐 3,000 sqft</span>
+                        </div>
+                        <div class="card-amenities">
+                            <span>Lakeside</span> • <span>Smart Home</span>
+                        </div>
+                        <a href="property.html" class="apply-btn"
+                            style="text-align:center; text-decoration:none; display:block;">View Details</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <!-- Footer (Same as Index) -->
+    <footer class="main-footer">
+        <div class="footer-container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <img src="assets/images/Logo.svg" alt="Invitation Homes" class="footer-logo">
+                    <p>The nation’s premier home leasing company.</p>
+                </div>
+                <!-- ... content preserved ... -->
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 Invitation Homes. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="scripts/main.js"></script>
+</body>
+
+</html>
